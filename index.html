@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kubernetes: Майстерність Оркестрації</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #326ce5 0%, #21409a 100%);
+        }
+        .k8s-logo {
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3));
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" alt="K8s Logo" class="h-8 w-8">
+                    <span class="text-xl font-bold text-[#326ce5]">Kubernetes</span>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-[#326ce5] transition">Про нас</a>
+                    <a href="#features" class="text-gray-600 hover:text-[#326ce5] transition">Можливості</a>
+                    <a href="#architecture" class="text-gray-600 hover:text-[#326ce5] transition">Архітектура</a>
+                    <a href="#get-started" class="bg-[#326ce5] text-white px-4 py-2 rounded-lg hover:bg-[#21409a] transition">Почати</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-20 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center mb-8">
+                <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" alt="Kubernetes" class="h-32 w-32 k8s-logo animate-pulse">
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">Оркеструйте свої контейнери</h1>
+            <p class="text-xl md:text-2xl mb-10 text-blue-100 max-w-3xl mx-auto">
+                Kubernetes (K8s) — це відкрита система для автоматизації розгортання, масштабування та керування контейнеризованими додатками.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="https://kubernetes.io/uk/docs/home/" target="_blank" class="bg-white text-[#326ce5] font-bold py-3 px-8 rounded-full shadow-lg hover:bg-blue-50 transition transform hover:-translate-y-1">
+                    Документація
+                </a>
+                <a href="#about" class="bg-blue-600 border border-blue-400 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition">
+                    Дізнатись більше
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 border-l-4 border-[#326ce5] pl-4">Що таке Kubernetes?</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Назва Kubernetes походить від грецького слова, що означає «керманич» або «пілот». Google відкрив проект Kubernetes у 2014 році. Kubernetes об’єднує понад 15 років досвіду Google у запуску виробничих робочих навантажень у великих масштабах із найкращими ідеями спільноти.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Він дозволяє групувати контейнери, що складають додаток, у логічні одиниці для зручного керування та виявлення.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i> Перевірено в продакшені
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i> Величезна екосистема
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i> Працює всюди (Cloud/On-premise)
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-inner border border-gray-200">
+                    <img src="https://kubernetes.io/images/docs/components-of-kubernetes.svg" alt="Architecture" class="w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Основні можливості</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Чому провідні компанії світу обирають K8s для своєї інфраструктури?</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 text-[#326ce5] rounded-lg flex items-center justify-center mb-6 text-2xl">
+                        <i class="fas fa-arrows-alt-v"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Автомасштабування</h3>
+                    <p class="text-gray-600">Автоматично змінюйте кількість контейнерів залежно від використання ресурсів CPU або інших метрик.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-green-100 text-green-600 rounded-lg flex items-center justify-center mb-6 text-2xl">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Самолікування</h3>
+                    <p class="text-gray-600">Перезапускає контейнери, що вийшли з ладу, замінює та переносить їх, коли вузли вмирають.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center mb-6 text-2xl">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Балансування</h3>
+                    <p class="text-gray-600">Розподіляє трафік між контейнерами, забезпечуючи стабільність розгортання вашого додатку.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="get-started" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-8">Готові поринути у світ Cloud Native?</h2>
+            <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
+                Почніть свій шлях з офіційної документації або спробуйте запустити свій перший кластер прямо зараз.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/" class="bg-[#326ce5] hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-bold transition">
+                    Базовий туторіал
+                </a>
+                <a href="https://minikube.sigs.k8s.io/docs/start/" class="bg-gray-700 hover:bg-gray-600 text-white px-8 py-3 rounded-lg font-bold transition">
+                    Спробувати Minikube
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 border-t border-gray-200 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                    <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg" alt="K8s Logo" class="h-6 w-6 opacity-60">
+                    <span class="text-gray-500 font-semibold uppercase tracking-wider">Kubernetes Project</span>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://github.com/kubernetes/kubernetes" class="text-gray-400 hover:text-[#326ce5] transition text-xl"><i class="fab fa-github"></i></a>
+                    <a href="https://twitter.com/kubernetesio" class="text-gray-400 hover:text-[#326ce5] transition text-xl"><i class="fab fa-twitter"></i></a>
+                    <a href="https://slack.k8s.io/" class="text-gray-400 hover:text-[#326ce5] transition text-xl"><i class="fab fa-slack"></i></a>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-gray-400 text-sm">
+                &copy; 2026 Створено для навчання K8s. Всі права належать спільноті.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
